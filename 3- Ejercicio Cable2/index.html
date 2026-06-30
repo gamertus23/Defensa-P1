@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8">
+		<title>Avisos de publicidad</title>
+		<link rel="stylesheet" href="css/estilos.css">
+		<script src="js/clases.js"></script>
+		<script src="js/funciones.js"></script>
+	</head>
+	<body>
+		<h1>Empresa de cable - Avisos</h1>
+		<h2>Alta de aviso</h2>
+		<form id="idFormulario">
+			<label for="idTexto">Texto:</label>
+			<input type="text" id="idTexto" required>
+			<br>
+			<label for="idHora">Hora:</label>
+			<input type="number" id="idHora" required min="0" max="23"> 
+			<br>
+			<label for="idDuracion">Duración en segundos:</label>
+			<input type="number" id="idDuracion"  min="1" required>
+			<br>
+			<input type="button" value="Agregar aviso" id="idBotonAgregar">
+		</form>	
+			
+		<h2>Lista de avisos</h2>
+		<!-- PARTE A -- agregar lista con id: idLista -->
+	 
+		<h2>Consulta duraciones</h2>
+			<label for="idDuracionConsulta">Duración mínima:</label>
+			<input type="number" id="idDuracionConsulta" min="1">
+			<input type="button" id="idBotonMostrar" value="Mostrar avisos">
+			
+			<table>
+				<thead>
+					<tr>
+						<th>Texto</th>
+						<th>Hora</th>
+						<th>Duración</th>
+					</tr>
+				</thead>
+				<tbody id="idTabla">
+				</tbody>
+			</table>
+			
+			
+		</body>
+	</html>	

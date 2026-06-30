@@ -1,0 +1,93 @@
+/* Autores: Santiago Rodriguez - 376414 ||| Renzo Amestoy - 361801 */
+
+body {
+    background-color: #7f7f7f;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    padding: 0px 80px 0px 0px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 20px 300px 0px 100px;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+article {
+    padding: 15px;
+    background-color: #f1f1f1;
+    margin: 25px 5px;
+    border-radius: 10px;
+}
+
+
+button {
+    color: white;
+    background-color: #0EA5B7;
+    border: none;
+    border-radius: 8px;
+    font-size: 10px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+}
+
+.btn-principal {
+    padding: 12px 16px;
+    min-width: 120px;
+}
+
+.btn-formulario {
+    padding: 12px 16px;
+    width: 100px;
+}
+
+.btn-tabla {
+    padding: 12px 14px;
+    width: 80px;
+}
+
+.btn-eliminar {
+    padding: 12px;
+    width: 60px;
+}
+
+.btn-tabla-orden {
+    padding: 12px 14px;
+    width: 100px;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #000000;
+    padding: 8px;
+}
+
+thead {
+    background-color: #f0f0f0;
+    text-align: center;
+}
+
+label {
+    display: inline-block;
+    width: 100px;
+}
+
+.span-articulo {
+    display: inline-block;
+    width: 150px;
+    color: #808080;
+}
+
+dialog {
+    border-radius: 10px;
+    padding: 30px;
+    width: fit-content;
+}
+
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}

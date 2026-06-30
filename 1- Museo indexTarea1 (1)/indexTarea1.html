@@ -1,0 +1,82 @@
+<!--    Tarea Programacion 1    -->
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Tarea Programación 1</title>
+	</head>
+	<body>
+		<header>
+			<h1>Museo de Arte</h1>
+			<p>Trabajo realizado por Nombre alumno (número)</p>
+		</header>
+		<section id="seccionIngresos">
+			<h2 id="tituloIngresos">Ingresos</h2>
+			<article id="registroArtistas">
+				<h3>Registrar Artistas</h3>
+			</article>
+			<article id="registroExposiciones">
+				<h3>Ingresar Exposiciones</h3>
+				<form id="formExposiciones">
+					<label for="idTitulo">Título:</label><br>
+					<input type="text" maxlength="40" id="idTitulo"><br>
+					<label for="idFecha">Fecha de comienzo:</label><br>
+					<input type="date" id="idFecha"><br>
+					<label for="idDescripcion">Descripción:</label><br>
+					<textArea id="idDescripcion" rows="2"></textArea><br>
+					<label for="artistas">Elegir artistas:</label><br>
+					<select id="artistas" multiple>
+					</select>
+					<input type="button" class="botonesArtistas" id="botonElegirArtista" value=">>">
+					<input type="button" class="botonesArtistas" id="botonQuitarArtista" value="<<">
+					<select id="artistasElegidos" multiple>
+					</select><br><br>
+					<input type="button" id="botonAgregarExposicion" class="botonesAgregar" value="Agregar Exposición">
+				</form>
+				<br><br>
+			</article>
+			<article id="registroComentarios">
+				<h3>Comentarios de Visitas</h3>
+				<label for="idExposicion">Exposición</label><br>
+				<select id="idExposicion">
+					<option value="">Título</option>
+				</select><br>
+				<label for="idNombreVisitante">Nombre del visitante:</label><br>
+				<input type="text" maxlength="40" id="idNombreVisitante"><br>
+				<label for="idComentariosVisita">Comentario:</label><br>
+				<textArea id="idComentariosVisita" rows="2"></textArea><br>
+				<input type="button" id="botonAgregarComentario" class="botonesAgregar" value="Agregar Comentario">
+				<br>
+			</article>
+		</section>
+		<section id="seccionInformacion">
+			<h2 id="tituloInformacion">Información General</h2>
+			<label>Título de la/s Exposicion/es con más artistas:</label>
+			<br>
+			<label>Título y fecha de la/s Exposicion/es sin comentarios:</label>
+			<ul id="expSinComentarios">
+			</ul>
+			<h2 id="tituloComentarios">Información de Comentarios</h2>
+			<label>Exposición:</label><br>
+			<select id="idExposiciones">
+				<option value="">Todas</option>
+			</select>
+			<br>
+			<table>
+				<thead>
+					<tr>
+						<th>Título</th>
+						<th>Nombre</th>
+						<th>Comentario</th>
+						<th>Guiada</th>
+						<th><input type="button" class="botonesAgregar" id="botonOrdenar" value="Calificación creciente"></th>
+					</tr>
+				</thead>
+				<tbody id="tablaComentarios"></tbody>
+			</table>
+			<br><br>
+		</section>
+	</body>
+</html>
+
